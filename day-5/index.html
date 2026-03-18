@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <a href="about.html">About Us</a>
+    <a href="product.html">Products</a>
+
+
+    <h1>Expense Tracker</h1>
+    <div id="form">
+        <form onsubmit="addExpense(event)">
+            <input type="text" placeholder="Expense title"/>
+            <input type="number" id="amount" placeholder="amount"/>
+            <select id="Category">
+                <option selected disabled>Select Expense Category </option>
+                <option value="transport">Transport</option>
+                <option value="food">Food</option>
+                <option value="Shopping">Shopping</option>
+                <option value="bills">bills</option>
+            </select>
+            <input type="date" id="data"/>
+            <button type="submit">Add Expense</button>
+        </form>
+    </div>
+
+    <h2>Total Spend: $<span id="total-amount">0.00</span></h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Amount</th>
+                <th>Category</th>
+                <th>Date</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="expense-table-body">
+    </table>
+    
+</body>
+<script src="main.js"></script>
+ 
